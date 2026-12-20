@@ -1,0 +1,16 @@
+{
+  "name": "neo-bypasser",
+  "version": "1.0.0",
+  "description": "Telegram link checker bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "grammy": "^1.30.0"
+  }
+}
